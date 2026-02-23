@@ -1,5 +1,0 @@
-firewall
-encryption
-penetration testing
-siem
-vulnerability

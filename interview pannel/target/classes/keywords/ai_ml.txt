@@ -1,6 +1,0 @@
-machine learning
-neural network
-tensorflow
-pytorch
-nlp
-computer vision
